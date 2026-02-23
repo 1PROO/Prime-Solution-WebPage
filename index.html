@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Solution — Smart Homes, Security & Low-Current Systems</title>
+    <meta name="description"
+        content="Prime Solution specializes in Smart Home Systems, Security & CCTV, Networking, Access Control, Fire Alarms, and Low-Current Solutions. Buy Your Safety.">
+    <meta name="keywords"
+        content="smart home, security systems, CCTV, access control, fire alarm, low current, networking, prime solution">
+    <meta name="author" content="Prime Solution">
+    <meta name="theme-color" content="#0A0E1A">
+
+    <meta property="og:title" content="Prime Solution — Smart Homes, Security & Low-Current Systems">
+    <meta property="og:description" content="Secure & automate your spaces with Prime Solution.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/logo-main.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Facebook Pixel placeholder -->
+    <!--
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+      (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init','YOUR_PIXEL_ID_HERE');fbq('track','PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"/></noscript>
+    -->
+</head>
+
+<body>
+
+    <!-- Cursor glow follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav__brand">
+                <span class="nav__brand-name">Prime S<span class="nav__brand-accent">o</span>luti<span
+                        class="nav__brand-accent">o</span>n</span>
+                <span class="nav__brand-tagline">Buy Your Safety</span>
+            </a>
+
+            <div class="nav__actions">
+                <!-- Language Toggle -->
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                    <span class="lang-toggle__label" id="langLabel">AR</span>
+                </button>
+
+                <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="nav__toggle-bar"></span>
+                    <span class="nav__toggle-bar"></span>
+                    <span class="nav__toggle-bar"></span>
+                </button>
+            </div>
+
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#hero" class="nav__link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#services" class="nav__link" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                <li><a href="#portfolio" class="nav__link" data-en="Portfolio" data-ar="أعمالنا">Portfolio</a></li>
+                <li><a href="#faq" class="nav__link" data-en="FAQ" data-ar="أسئلة شائعة">FAQ</a></li>
+                <li><a href="#contact" class="nav__link nav__link--cta" data-en="Contact Us"
+                        data-ar="تواصل معنا">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="hero">
+            <div class="hero__bg">
+                <div class="hero__grid-bg"></div>
+                <div class="hero__orb hero__orb--1"></div>
+                <div class="hero__orb hero__orb--2"></div>
+                <div class="hero__orb hero__orb--3"></div>
+                <div class="hero__glow-line hero__glow-line--1"></div>
+                <div class="hero__glow-line hero__glow-line--2"></div>
+            </div>
+            <div class="hero__content container">
+                <div class="hero__badge reveal-up" data-en="🔒 Trusted by 500+ Clients" data-ar="🔒 موثوق من 500+ عميل">
+                    🔒 Trusted by 500+ Clients</div>
+                <h1 class="hero__title reveal-up" data-delay="1">
+                    <span class="hero__title-line" data-en="Secure & Automate" data-ar="أمّن وتحكّم في">Secure &
+                        Automate</span><br>
+                    <span class="hero__title--highlight" data-en="Your Spaces" data-ar="مساحاتك الذكية">Your
+                        Spaces</span>
+                </h1>
+                <p class="hero__subtitle reveal-up" data-delay="2"
+                    data-en="Smart Homes, Advanced Security & Low-Current Systems — all expertly designed, installed, and maintained by Prime Solution."
+                    data-ar="المنازل الذكية، أنظمة الأمان المتقدمة وأنظمة التيار الخفيف — مصممة ومركبة بخبرة عالية من Prime Solution.">
+                    Smart Homes, Advanced Security & Low-Current Systems — all expertly designed, installed, and
+                    maintained by Prime Solution.
+                </p>
+                <div class="hero__cta-group reveal-up" data-delay="3">
+                    <a href="#" class="btn btn--primary btn--glow wa-cta"
+                        data-wa-msg="مرحباً، أريد حجز معاينة لمشروعي. 🏠" id="heroBookBtn">
+                        <span data-en="حجز معاينة — Book Inspection" data-ar="حجز معاينة">حجز معاينة — Book
+                            Inspection</span>
+                    </a>
+                    <a href="#" class="btn btn--outline wa-cta" data-wa-msg="مرحباً، أريد طلب تسعير لمشروعي. 💰"
+                        id="heroQuoteBtn">
+                        <span data-en="طلب تسعير — Request Quote" data-ar="طلب تسعير">طلب تسعير — Request Quote</span>
+                    </a>
+                </div>
+                <div class="hero__stats reveal-up" data-delay="4">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="500">0</span><span class="hero__stat-plus">+</span>
+                        <span class="hero__stat-label" data-en="Clients" data-ar="عميل">Clients</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="15">0</span><span class="hero__stat-plus">+</span>
+                        <span class="hero__stat-label" data-en="Services" data-ar="خدمة">Services</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="10">0</span><span class="hero__stat-plus">+</span>
+                        <span class="hero__stat-label" data-en="Years" data-ar="سنة خبرة">Years</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SERVICES ===================== -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-header__tag" data-en="What We Offer" data-ar="ما نقدمه">What We Offer</span>
+                    <h2 class="section-header__title" data-en="Our Services" data-ar="خدماتنا">Our Services</h2>
+                    <p class="section-header__subtitle"
+                        data-en="Comprehensive smart solutions to secure, connect, and automate your world."
+                        data-ar="حلول ذكية شاملة لتأمين وربط وأتمتة عالمك.">Comprehensive smart solutions to secure,
+                        connect, and automate your world.</p>
+                </div>
+                <div class="services__grid">
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <polyline points="9 22 9 12 15 12 15 22" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Smart Home Systems" data-ar="أنظمة المنازل الذكية">
+                            Smart Home Systems</h3>
+                        <p class="service-card__desc"
+                            data-en="Full automation — lighting, climate, curtains & appliances."
+                            data-ar="أتمتة كاملة — إضاءة، تكييف، ستائر وأجهزة.">Full automation — lighting, climate,
+                            curtains & appliances.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                                <circle cx="12" cy="13" r="4" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Security Systems & CCTV"
+                            data-ar="أنظمة الأمان والكاميرات">Security Systems & CCTV</h3>
+                        <p class="service-card__desc" data-en="24/7 HD & IP surveillance, DVR/NVR & remote monitoring."
+                            data-ar="مراقبة على مدار الساعة بكاميرات HD و IP.">24/7 HD & IP surveillance, DVR/NVR &
+                            remote monitoring.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Intercom & PBX" data-ar="إنتركم وسنترال">Intercom & PBX
+                        </h3>
+                        <p class="service-card__desc" data-en="Video intercoms and professional PBX telephone systems."
+                            data-ar="إنتركم فيديو وأنظمة سنترال احترافية.">Video intercoms and professional PBX
+                            telephone systems.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="8" rx="2" />
+                                <rect x="2" y="14" width="20" height="8" rx="2" />
+                                <line x1="6" y1="6" x2="6.01" y2="6" />
+                                <line x1="6" y1="18" x2="6.01" y2="18" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Networking & Low-Current" data-ar="شبكات وتيار خفيف">
+                            Networking & Low-Current</h3>
+                        <p class="service-card__desc"
+                            data-en="Structured cabling, fiber optics, Wi-Fi & enterprise networking."
+                            data-ar="كابلات هيكلية، فايبر، واي فاي وشبكات مؤسسية.">Structured cabling, fiber optics,
+                            Wi-Fi & enterprise networking.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M4.93 4.93a10 10 0 0 1 14.14 0" />
+                                <path d="M7.76 7.76a6 6 0 0 1 8.48 0" />
+                                <line x1="12" y1="12" x2="12" y2="22" />
+                                <path d="M8 22h8" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Satellite, Receivers & IPTV"
+                            data-ar="دش مركزي وريسيفر و IPTV">Satellite, Receivers & IPTV</h3>
+                        <p class="service-card__desc"
+                            data-en="Central satellite distribution, hotel IPTV & entertainment."
+                            data-ar="توزيع دش مركزي، IPTV فندقي وترفيه.">Central satellite distribution, hotel IPTV &
+                            entertainment.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="3" y="11" width="18" height="11" rx="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Access Control & Smart Locks"
+                            data-ar="أنظمة الدخول والأقفال الذكية">Access Control & Smart Locks</h3>
+                        <p class="service-card__desc"
+                            data-en="Fingerprint, card & face-recognition for buildings & offices."
+                            data-ar="بصمة، كارت والتعرف على الوجه للمباني والمكاتب.">Fingerprint, card &
+                            face-recognition for buildings & offices.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="1" y="3" width="22" height="18" rx="2" />
+                                <line x1="1" y1="9" x2="23" y2="9" />
+                                <line x1="1" y1="15" x2="23" y2="15" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Automated Gates & Garages"
+                            data-ar="بوابات وجراجات أوتوماتيكية">Automated Gates & Garages</h3>
+                        <p class="service-card__desc"
+                            data-en="Sliding, swing & barrier gates with remote control & sensors."
+                            data-ar="بوابات سحب وباريير مع تحكم عن بعد.">Sliding, swing & barrier gates with remote
+                            control & sensors.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Time & Attendance" data-ar="أجهزة الحضور والانصراف">
+                            Time & Attendance</h3>
+                        <p class="service-card__desc"
+                            data-en="Biometric & RFID attendance with HR software integration."
+                            data-ar="أجهزة بصمة و RFID مع ربط برامج الموارد البشرية.">Biometric & RFID attendance with
+                            HR software integration.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M12 2c1 3 3.5 4.5 3.5 8A5.5 5.5 0 0 1 10 15.5a3.5 3.5 0 0 0 5-3c0-3-2-5-3-7z" />
+                                <path d="M8 15.5A5.5 5.5 0 0 0 13.5 21h1A5.5 5.5 0 0 0 20 15.5c0-4-3-6-4.5-8" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Fire Alarm & Firefighting"
+                            data-ar="إنذار الحريق وأنظمة الإطفاء">Fire Alarm & Firefighting</h3>
+                        <p class="service-card__desc"
+                            data-en="Addressable & conventional detection, suppression & early warning."
+                            data-ar="كشف حرائق وإنذار مبكر وأنظمة إطفاء.">Addressable & conventional detection,
+                            suppression & early warning.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Burglar Alarm Systems" data-ar="أنظمة إنذار السرقة">
+                            Burglar Alarm Systems</h3>
+                        <p class="service-card__desc"
+                            data-en="Motion, door/window & vibration sensors with 24/7 monitoring."
+                            data-ar="حساسات حركة، أبواب/شبابيك واهتزاز مع مراقبة 24/7.">Motion, door/window & vibration
+                            sensors with 24/7 monitoring.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="UPS, BMS, Generators & Solar"
+                            data-ar="UPS وأنظمة إدارة المباني والطاقة الشمسية">UPS, BMS, Generators & Solar</h3>
+                        <p class="service-card__desc" data-en="Uninterrupted power, BMS & renewable energy solutions."
+                            data-ar="طاقة بدون انقطاع و BMS وحلول طاقة متجددة.">Uninterrupted power, BMS & renewable
+                            energy solutions.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Sound Systems" data-ar="أنظمة الصوت">Sound Systems</h3>
+                        <p class="service-card__desc"
+                            data-en="Professional audio for conferences, mosques & event venues."
+                            data-ar="صوتيات احترافية للمؤتمرات والمساجد وقاعات الفعاليات.">Professional audio for
+                            conferences, mosques & event venues.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Nurse Call Systems" data-ar="أنظمة استدعاء التمريض">
+                            Nurse Call Systems</h3>
+                        <p class="service-card__desc"
+                            data-en="Hospital & clinic solutions with bedside buttons & central panels."
+                            data-ar="حلول للمستشفيات والعيادات مع أزرار السرير ولوحات مركزية.">Hospital & clinic
+                            solutions with bedside buttons & central panels.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                <line x1="12" y1="19" x2="12" y2="23" />
+                                <line x1="8" y1="23" x2="16" y2="23" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Public Address Systems" data-ar="أنظمة الإذاعة العامة">
+                            Public Address Systems</h3>
+                        <p class="service-card__desc" data-en="Speakers, amplifiers & zoned PA for any facility."
+                            data-ar="سماعات ومكبرات صوت وأنظمة PA لأي منشأة.">Speakers, amplifiers & zoned PA for any
+                            facility.</p>
+                    </div>
+                    <div class="service-card reveal-up" data-tilt>
+                        <div class="service-card__glow"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg></div>
+                        <h3 class="service-card__title" data-en="Digital Advertising Screens"
+                            data-ar="شاشات الإعلان الرقمية">Digital Advertising Screens</h3>
+                        <p class="service-card__desc" data-en="Digital signage, video walls & content management."
+                            data-ar="لافتات رقمية وحوائط فيديو وإدارة المحتوى.">Digital signage, video walls & content
+                            management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PORTFOLIO ===================== -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-header__tag" data-en="Our Work" data-ar="أعمالنا">Our Work</span>
+                    <h2 class="section-header__title" data-en="Previous Projects" data-ar="مشاريع سابقة">Previous
+                        Projects</h2>
+                    <p class="section-header__subtitle"
+                        data-en="A glimpse into our completed installations and smart solutions."
+                        data-ar="لمحة عن مشاريعنا المكتملة وحلولنا الذكية.">A glimpse into our completed installations
+                        and smart solutions.</p>
+                </div>
+                <div class="portfolio__grid">
+                    <div class="portfolio__item portfolio__item--tall reveal-up"><img
+                            src="https://images.unsplash.com/photo-1558002038-1055907df827?w=600&q=80" alt="Smart Home"
+                            loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Smart Home</span>
+                            <h4 data-en="Villa Automation System" data-ar="نظام أتمتة فيلا">Villa Automation System</h4>
+                        </div>
+                    </div>
+                    <div class="portfolio__item reveal-up"><img
+                            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80"
+                            alt="Server Room" loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Networking</span>
+                            <h4 data-en="Enterprise Server Room" data-ar="غرفة سيرفرات">Enterprise Server Room</h4>
+                        </div>
+                    </div>
+                    <div class="portfolio__item reveal-up"><img
+                            src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=600&q=80" alt="CCTV"
+                            loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Security</span>
+                            <h4 data-en="Commercial CCTV Setup" data-ar="نظام كاميرات تجاري">Commercial CCTV Setup</h4>
+                        </div>
+                    </div>
+                    <div class="portfolio__item reveal-up"><img
+                            src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80"
+                            alt="Smart Control" loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Smart Home</span>
+                            <h4 data-en="Penthouse Smart Control" data-ar="تحكم ذكي بنتهاوس">Penthouse Smart Control
+                            </h4>
+                        </div>
+                    </div>
+                    <div class="portfolio__item portfolio__item--tall reveal-up"><img
+                            src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&q=80"
+                            alt="Data Center" loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Infrastructure</span>
+                            <h4 data-en="Data Center Build-out" data-ar="إنشاء مركز بيانات">Data Center Build-out</h4>
+                        </div>
+                    </div>
+                    <div class="portfolio__item reveal-up"><img
+                            src="https://images.unsplash.com/photo-1580983218765-84205d6fd8e3?w=600&q=80"
+                            alt="Access Control" loading="lazy">
+                        <div class="portfolio__overlay"><span class="portfolio__tag">Access Control</span>
+                            <h4 data-en="Office Entry System" data-ar="نظام دخول مكتبي">Office Entry System</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FAQ ===================== -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-header__tag" data-en="Questions?" data-ar="أسئلة؟">Questions?</span>
+                    <h2 class="section-header__title" data-en="Frequently Asked Questions" data-ar="الأسئلة الشائعة">
+                        Frequently Asked Questions</h2>
+                    <p class="section-header__subtitle" data-en="Everything you need to know about our services."
+                        data-ar="كل ما تحتاج معرفته عن خدماتنا.">Everything you need to know about our services.</p>
+                </div>
+                <div class="faq__list">
+                    <div class="faq__item reveal-up">
+                        <button class="faq__question" aria-expanded="false"><span
+                                data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit?"
+                                data-ar="لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسينغ إيليت؟">Lorem ipsum dolor
+                                sit amet, consectetur adipiscing elit?</span><svg class="faq__chevron"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></button>
+                        <div class="faq__answer">
+                            <p data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+                                data-ar="لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسينغ إيليت. سيد دو إيوسمود تيمبور.">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                                incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item reveal-up">
+                        <button class="faq__question" aria-expanded="false"><span
+                                data-en="Ut enim ad minim veniam, quis nostrud exercitation?"
+                                data-ar="أوت إنيم أد مينيم فينيام، كويس نوسترود إكسيرسيتاتيون؟">Ut enim ad minim veniam,
+                                quis nostrud exercitation?</span><svg class="faq__chevron" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></button>
+                        <div class="faq__answer">
+                            <p data-en="Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+                                data-ar="دويس أوتي إيروري دولور إن ريبريهينديريت إن فولوبتاتي فيليت.">Duis aute irure
+                                dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq__item reveal-up">
+                        <button class="faq__question" aria-expanded="false"><span
+                                data-en="Sed do eiusmod tempor incididunt ut labore et dolore?"
+                                data-ar="سيد دو إيوسمود تيمبور إنسيديدونت أوت لابوري إت دولوري؟">Sed do eiusmod tempor
+                                incididunt ut labore et dolore?</span><svg class="faq__chevron" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></button>
+                        <div class="faq__answer">
+                            <p data-en="Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                                data-ar="إكسيبتير سينت أوكايكات كوبيداتات نون برويدينت، سونت إن كولبا.">Excepteur sint
+                                occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                                laborum.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item reveal-up">
+                        <button class="faq__question" aria-expanded="false"><span
+                                data-en="Quis autem vel eum iure reprehenderit qui in ea voluptate?"
+                                data-ar="كويس أوتيم فيل إيوم إيوري ريبريهينديريت كوي إن إيا فولوبتاتي؟">Quis autem vel
+                                eum iure reprehenderit qui in ea voluptate?</span><svg class="faq__chevron"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></button>
+                        <div class="faq__answer">
+                            <p data-en="Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit."
+                                data-ar="نيمو إنيم إيبسام فولوبتاتيم كويا فولوبتاس سيت أسبيرناتور.">Nemo enim ipsam
+                                voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item reveal-up">
+                        <button class="faq__question" aria-expanded="false"><span
+                                data-en="At vero eos et accusamus et iusto odio dignissimos ducimus?"
+                                data-ar="أت فيرو إيوس إت أكوساموس إت إيوستو أوديو ديغنيسيموس دوسيموس؟">At vero eos et
+                                accusamus et iusto odio dignissimos ducimus?</span><svg class="faq__chevron"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></button>
+                        <div class="faq__answer">
+                            <p data-en="Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit."
+                                data-ar="نام ليبيرو تيمبوري، كوم سولوتا نوبيس إست إليجيندي أوبتيو.">Nam libero tempore,
+                                cum soluta nobis est eligendi optio cumque nihil impedit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-header__tag" data-en="Get In Touch" data-ar="تواصل معنا">Get In Touch</span>
+                    <h2 class="section-header__title" data-en="Book an Inspection or Request a Quote"
+                        data-ar="احجز معاينة أو اطلب عرض سعر">Book an Inspection or Request a Quote</h2>
+                    <p class="section-header__subtitle"
+                        data-en="Fill the form — you'll be taken to WhatsApp for fast communication."
+                        data-ar="املأ النموذج — سيتم نقلك للواتساب للتواصل السريع.">Fill the form — you'll be taken to
+                        WhatsApp for fast communication.</p>
+                </div>
+                <form class="contact__form reveal-up" id="contactForm" novalidate>
+                    <div class="contact__form-grid">
+                        <div class="form-group">
+                            <label for="name" class="form-label" data-en="Full Name" data-ar="الاسم الكامل">Full
+                                Name</label>
+                            <input type="text" id="name" name="name" class="form-input"
+                                data-placeholder-en="Your full name" data-placeholder-ar="اسمك الكامل"
+                                placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label" data-en="Phone Number" data-ar="رقم الهاتف">Phone
+                                Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+20 1XX XXX XXXX"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label" data-en="Email Address"
+                                data-ar="البريد الإلكتروني">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                data-placeholder-en="you@example.com" data-placeholder-ar="بريدك الإلكتروني"
+                                placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="service" class="form-label" data-en="Service Needed"
+                                data-ar="الخدمة المطلوبة">Service Needed</label>
+                            <select id="service" name="service" class="form-input form-select" required>
+                                <option value="" disabled selected data-en="Select a service..." data-ar="اختر خدمة...">
+                                    Select a service...</option>
+                                <option value="Smart Home Systems">Smart Home Systems</option>
+                                <option value="Security Systems & CCTV">Security Systems & CCTV</option>
+                                <option value="Audio/Visual Intercom & PBX">Intercom & PBX</option>
+                                <option value="Networking & Low-Current">Networking & Low-Current</option>
+                                <option value="Satellite, Receivers & IPTV">Satellite & IPTV</option>
+                                <option value="Access Control & Smart Locks">Access Control</option>
+                                <option value="Automated Gates & Garages">Gates & Garages</option>
+                                <option value="Time & Attendance">Time & Attendance</option>
+                                <option value="Fire Alarm & Firefighting">Fire Alarm</option>
+                                <option value="Burglar Alarm Systems">Burglar Alarm</option>
+                                <option value="UPS, BMS, Generators & Solar">UPS, BMS & Solar</option>
+                                <option value="Sound Systems">Sound Systems</option>
+                                <option value="Nurse Call Systems">Nurse Call</option>
+                                <option value="Public Address Systems">Public Address</option>
+                                <option value="Digital Advertising Screens">Digital Screens</option>
+                            </select>
+                        </div>
+                        <div class="form-group form-group--full">
+                            <label for="message" class="form-label" data-en="Message" data-ar="الرسالة">Message</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" rows="4"
+                                data-placeholder-en="Tell us about your project..."
+                                data-placeholder-ar="أخبرنا عن مشروعك..."
+                                placeholder="Tell us about your project..."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn--wa btn--full btn--glow" id="submitBtn">
+                        <svg viewBox="0 0 32 32" fill="currentColor" width="20" height="20">
+                            <path
+                                d="M16.004 0C7.164 0 .002 7.158.002 15.995c0 2.82.737 5.574 2.138 7.998L0 32l8.244-2.104a16.01 16.01 0 0 0 7.756 1.978h.004C24.84 31.874 32 24.716 32 15.879 32 7.158 24.844 0 16.004 0zm7.358 19.258c-.404-.2-2.386-1.177-2.756-1.31-.37-.136-.64-.202-.91.2-.27.404-1.044 1.31-1.28 1.58-.236.27-.47.304-.874.102s-1.706-.628-3.25-2.004c-1.202-1.07-2.012-2.392-2.248-2.796-.236-.404-.024-.622.178-.822.182-.18.404-.47.606-.706.202-.236.27-.404.404-.674.136-.27.068-.506-.034-.706-.1-.202-.91-2.192-1.246-3.002-.328-.788-.66-.682-.91-.694-.236-.012-.506-.014-.776-.014s-.708.1-1.078.506c-.37.404-1.414 1.382-1.414 3.372s1.448 3.912 1.65 4.182c.202.27 2.85 4.348 6.904 6.098.964.416 1.716.664 2.302.85.968.308 1.85.264 2.546.16.776-.116 2.386-.976 2.722-1.918.336-.944.336-1.752.236-1.918-.1-.168-.37-.27-.776-.472z" />
+                        </svg>
+                        <span data-en="Send via WhatsApp" data-ar="أرسل عبر واتساب">Send via WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo-text">
+                        <span class="footer__brand-name">Prime S<span class="accent">o</span>luti<span
+                                class="accent">o</span>n</span>
+                        <span class="footer__brand-tagline">Buy Your Safety</span>
+                    </div>
+                    <p class="footer__tagline" data-en="Smart Homes, Security & Low-Current Systems."
+                        data-ar="المنازل الذكية، الأمان وأنظمة التيار الخفيف.">Smart Homes, Security & Low-Current
+                        Systems.</p>
+                </div>
+                <div class="footer__links">
+                    <h4 data-en="Social Media" data-ar="وسائل التواصل">Social Media</h4>
+                    <ul>
+                        <li><a href="https://www.facebook.com/primesoolution" target="_blank"
+                                rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="#services" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                        <li><a href="#portfolio" data-en="Portfolio" data-ar="أعمالنا">Portfolio</a></li>
+                        <li><a href="#faq" data-en="FAQ" data-ar="أسئلة شائعة">FAQ</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact-info">
+                    <h4 data-en="Contact Us" data-ar="تواصل معنا">Contact Us</h4>
+                    <ul>
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>+20 100 341 8966</li>
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>info@primesolution.com</li>
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>Cairo, Egypt</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Prime Solution. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== WHATSAPP FLOAT ===================== -->
+    <a href="https://wa.me/201003418966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%F0%9F%91%8B" target="_blank"
+        rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp" id="whatsappBtn">
+        <svg viewBox="0 0 32 32" fill="#fff" width="28" height="28">
+            <path
+                d="M16.004 0C7.164 0 .002 7.158.002 15.995c0 2.82.737 5.574 2.138 7.998L0 32l8.244-2.104a16.01 16.01 0 0 0 7.756 1.978h.004C24.84 31.874 32 24.716 32 15.879 32 7.158 24.844 0 16.004 0zm0 29.298a13.39 13.39 0 0 1-6.834-1.87l-.49-.29-5.088 1.334 1.358-4.96-.318-.506A13.37 13.37 0 0 1 2.576 15.995C2.576 8.587 8.59 2.576 16.004 2.576c7.298 0 13.42 6.011 13.42 13.303 0 7.412-6.122 13.42-13.42 13.42zm7.358-10.04c-.404-.2-2.386-1.177-2.756-1.31-.37-.136-.64-.202-.91.2-.27.404-1.044 1.31-1.28 1.58-.236.27-.47.304-.874.102s-1.706-.628-3.25-2.004c-1.202-1.07-2.012-2.392-2.248-2.796-.236-.404-.024-.622.178-.822.182-.18.404-.47.606-.706.202-.236.27-.404.404-.674.136-.27.068-.506-.034-.706-.1-.202-.91-2.192-1.246-3.002-.328-.788-.66-.682-.91-.694-.236-.012-.506-.014-.776-.014s-.708.1-1.078.506c-.37.404-1.414 1.382-1.414 3.372s1.448 3.912 1.65 4.182c.202.27 2.85 4.348 6.904 6.098.964.416 1.716.664 2.302.85.968.308 1.85.264 2.546.16.776-.116 2.386-.976 2.722-1.918.336-.944.336-1.752.236-1.918-.1-.168-.37-.27-.776-.472z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
